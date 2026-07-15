@@ -1,0 +1,13 @@
+__pycache__
+tmp
+.DS_Store
+*.log
+*.txt
+*.csv
+results
+result
+.pytest_cache
+*.sh
+scripts
+.env
+.vscode
