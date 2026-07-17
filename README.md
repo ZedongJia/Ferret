@@ -173,8 +173,10 @@ sudo python main.py \
 Written under `--output-dir`:
 
 - `address.sqlite` — cumulative address map (probed / cached / aliased).
-- `address.csv`    — final dump of all discovered active addresses.
+- `address.csv`    — final dump of all addresses (including four types: [seed, alias, forward, transfer]).
 - `metric.txt`     — a single line `elapsed_seconds,peak_rss_MiB`.
+
+> Note: forward + transfer = Gen
 
 ## Repository Layout
 
