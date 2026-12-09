@@ -94,6 +94,7 @@ Ferret-repo/
 │   └── backbone/
 │       ├── zmap.py               # real ZMap ICMPv6 backend
 │       └── fake.py               # deterministic fake backend for offline runs
+├── LICENSE
 └── README.md
 ```
 
@@ -113,10 +114,6 @@ The evaluation in the paper uses IPv6 Hitlist snapshots from **January–April
 Ferret is CPU-only; on a 24-core machine a 10M-budget run completes in roughly
 the same wall-clock time as the ZMap probing itself.
 
-## Citation
-
-TBD.
-
 ## License
 
-TBD.
+MIT License. See [LICENSE](LICENSE) for details.
